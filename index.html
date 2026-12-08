@@ -111,6 +111,8 @@ section+section{border-top:1px solid var(--line)}
 .card-visual{position:relative;height:150px;background:linear-gradient(135deg,#1b1b40,#2a1a5e 55%,#3b1d7a);display:flex;align-items:center;justify-content:center;overflow:hidden}
 .card-visual::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.14) 1.2px,transparent 1.2px);background-size:16px 16px;opacity:.5}
 .card-visual b{position:relative;z-index:1;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:44px;color:rgba(255,255,255,.92);text-shadow:0 4px 24px rgba(0,0,0,.4)}
+.card-visual img{width:100%;height:100%;object-fit:cover;display:block;position:relative;z-index:1}
+.card-visual.green{background:linear-gradient(135deg,#128C7E,#25D366)}
 .card-num{position:absolute;top:14px;right:16px;z-index:2;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:13px;letter-spacing:.1em;color:#c4b5fd;background:rgba(10,10,26,.55);border:1px solid rgba(167,139,250,.4);border-radius:999px;padding:4px 10px}
 .card-body{padding:24px;display:flex;flex-direction:column;flex:1}
 .card h3{font-size:21px;margin-bottom:6px}
@@ -198,7 +200,7 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
   <section class="hero" id="accueil" style="border-top:none">
     <div class="hero-grid">
       <div>
-        <span class="pill reveal">Développeur · Ayiti &amp; diaspora</span>
+        <span class="pill reveal">Développeur Américain</span>
         <h1 class="reveal">Salut, je suis <span class="grad">ANDY</span><br>Je construis des produits digitaux utiles.</h1>
         <p class="reveal">Sites web, apps Android, bots WhatsApp et systèmes sur mesure. Je me concentre sur des interfaces claires, des systèmes fiables et une vraie livraison en production — des produits pensés pour être utilisés chaque jour, pas seulement regardés.</p>
         <div class="cta-row reveal">
@@ -239,12 +241,12 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
       </div>
       <div class="stats reveal">
         <div class="stat">
-          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
-          <b>3</b><span>Produits en ligne</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/><line x1="2" y1="7" x2="7" y2="7"/><line x1="2" y1="17" x2="7" y2="17"/><line x1="17" y1="17" x2="22" y2="17"/><line x1="17" y1="7" x2="22" y2="7"/></svg></div>
+          <b>5</b><span>Vidéos IA</span>
         </div>
         <div class="stat">
-          <div class="ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-          <b>29K</b><span>Abonnés WhatsApp</span>
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></div>
+          <b>7</b><span>Sites en ligne</span>
         </div>
         <div class="stat">
           <div class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg></div>
@@ -290,7 +292,7 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
     </div>
     <div class="grid" id="projectGrid">
       <div class="card reveal" data-cat="web whatsapp">
-        <div class="card-visual"><span class="card-num">01</span><b>SF</b></div>
+        <div class="card-visual"><span class="card-num">01</span><img src="assets/folder.jpg" alt="SWIFTT FOLDER"></div>
         <div class="card-body">
           <h3>SWIFTT FOLDER</h3>
           <p>Répertoire international de contacts : inscription par pays, base partagée en temps réel, 10 000 contacts maximum, export VCF.</p>
@@ -299,7 +301,7 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
         </div>
       </div>
       <div class="card reveal" data-cat="web">
-        <div class="card-visual"><span class="card-num">02</span><b>SC</b></div>
+        <div class="card-visual"><span class="card-num">02</span><img src="assets/cadeaux.webp" alt="Swiftt Cadeaux" style="object-position:center 65%"></div>
         <div class="card-body">
           <h3>Swiftt Cadeaux</h3>
           <p>Cadeaux numériques personnalisés : créateur en 6 étapes, thèmes variés, commande et paiement via WhatsApp (MonCash, Binance).</p>
@@ -316,22 +318,49 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
           <div class="card-foot"><a class="btn sm" href="https://sigma-academyy.netlify.app/" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
         </div>
       </div>
-      <div class="card reveal" data-cat="whatsapp">
-        <div class="card-visual"><span class="card-num">04</span><b>M♥</b></div>
+      <div class="card reveal" data-cat="web">
+        <div class="card-visual"><span class="card-num">04</span><img src="assets/topup.jpg" alt="SWIFTT TOPUP"></div>
         <div class="card-body">
-          <h3>Message D'amour</h3>
-          <p>Chaîne WhatsApp de messages d'amour quotidiens, suivie par une communauté de près de 29 000 abonnés.</p>
-          <div class="meta">WhatsApp · Communauté · Contenu</div>
-          <div class="card-foot"><a class="btn sm" href="https://whatsapp.com/channel/0029Vb8DjQvDzgTHf6GvnD11" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
+          <h3>SWIFTT TOPUP</h3>
+          <p>Recharges de jeux par Player ID — Free Fire, eFootball et autres. Commande sur WhatsApp, paiement MonCash ou Binance.</p>
+          <div class="meta">Web · Jeux · Paiement mobile</div>
+          <div class="card-foot"><a class="btn sm" href="https://swiftt-topup.netlify.app/" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
+        </div>
+      </div>
+      <div class="card reveal" data-cat="web">
+        <div class="card-visual"><span class="card-num">05</span><img src="assets/konnen-mwen.jpg" alt="Konnen Mwen"></div>
+        <div class="card-body">
+          <h3>Konnen Mwen</h3>
+          <p>Plateforme de quiz : chacun crée son propre quiz, le partage par lien, et les scores s'affichent dans un Top 10.</p>
+          <div class="meta">Web · Quiz · Top 10</div>
+          <div class="card-foot"><a class="btn sm" href="https://konnen-mwen.vercel.app/" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
+        </div>
+      </div>
+      <div class="card reveal" data-cat="web">
+        <div class="card-visual"><span class="card-num">06</span><img src="assets/flix.jpg" alt="SWIFTT FLIX"></div>
+        <div class="card-body">
+          <h3>SWIFTT FLIX</h3>
+          <p>Streaming des vidéos IA d'ANDY SWIFTT : films, séries et animations créés avec l'intelligence artificielle.</p>
+          <div class="meta">Web · Streaming IA · Vidéo</div>
+          <div class="card-foot"><a class="btn sm" href="https://swiftt-flix.vercel.app/" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
+        </div>
+      </div>
+      <div class="card reveal" data-cat="web">
+        <div class="card-visual"><span class="card-num">07</span><b>AS</b></div>
+        <div class="card-body">
+          <h3>ANDY SWIFTT</h3>
+          <p>Sites web, IA et automatisation : le site de services d'ANDY SWIFTT LLC pour les entreprises.</p>
+          <div class="meta">Web · Services · IA</div>
+          <div class="card-foot"><a class="btn sm" href="https://andyswifttllc.netlify.app/" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
         </div>
       </div>
       <div class="card reveal" data-cat="whatsapp">
-        <div class="card-visual"><span class="card-num">05</span><b>CH</b></div>
+        <div class="card-visual green"><span class="card-num">08</span><b>WA</b></div>
         <div class="card-body">
-          <h3>Chaîne whatsapp</h3>
-          <p>Chaîne whatsapp bananito</p>
-          <div class="meta">WhatsApp</div>
-          <div class="card-foot"><a class="btn sm" href="https://whatsapp.com/channel/0029Vb9MBmf5vKA4LuaTbc36" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
+          <h3>Chaîne WhatsApp</h3>
+          <p>La nouvelle chaîne WhatsApp d'ANDY SWIFTT — suis-la pour les nouveautés et les annonces.</p>
+          <div class="meta">WhatsApp · Chaîne</div>
+          <div class="card-foot"><a class="btn sm" href="https://whatsapp.com/channel/0029VbERmcgEFeXq5xE8am2U" target="_blank" rel="noopener">Ouvrir ↗</a><span class="status"><span class="dot"></span>EN LIGNE</span></div>
         </div>
       </div>
       <!-- NOUVO KAT: kole nouvo kat la jis anvan liy sa a -->
@@ -370,7 +399,7 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
         <div class="cta-row reveal">
           <a class="btn" href="https://wa.me/18735972113" target="_blank" rel="noopener">Démarrer sur WhatsApp →</a>
         </div>
-        <span class="avail reveal"><i></i>Disponible pour de nouveaux projets — Ayiti &amp; diaspora.</span>
+        <span class="avail reveal"><i></i>Disponible pour de nouveaux projets.</span>
       </div>
       <div class="watermark reveal">05<small>CONTACT</small></div>
     </div>
@@ -402,7 +431,7 @@ footer{background:#08081a;border-top:1px solid var(--line);padding:64px 0 28px}
       <div>
         <h4>CONTACT</h4>
         <a href="https://wa.me/18735972113" target="_blank" rel="noopener">WhatsApp ↗</a>
-        <a href="https://whatsapp.com/channel/0029Vb8DjQvDzgTHf6GvnD11" target="_blank" rel="noopener">Chaîne WhatsApp ↗</a>
+        <a href="https://whatsapp.com/channel/0029VbERmcgEFeXq5xE8am2U" target="_blank" rel="noopener">Chaîne WhatsApp ↗</a>
       </div>
     </div>
     <div class="foot-bottom">
